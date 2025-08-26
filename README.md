@@ -2,6 +2,10 @@
 
 React Native Expoを使用した動画編集アプリです。動画のトリミング、テキスト追加（縦書き/横書き対応）、テンプレート適用、動画書き出し機能を提供します。
 
+## 🔗 リポジトリ
+
+**GitHub**: https://github.com/hiromps/video-editor-app
+
 ## 機能
 
 ### 1. Import（動画選択）
